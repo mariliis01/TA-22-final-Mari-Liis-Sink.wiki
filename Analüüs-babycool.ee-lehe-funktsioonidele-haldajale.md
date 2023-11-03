@@ -1,0 +1,21 @@
+**Analüüs babycool.ee lehe funktsioonidele haldajale**
+
+- Postituste ehk blogi tegemine ja haldamine 
+- lehtede haldamine 
+- kommentaaride haldamine / kommentaarid välja võetud
+- ühendatud ära kõik mõõdikud - GA4, Meta, search console, Google ads
+- GDPR haldus, hetkel kehva - peaks olema sama mis rahvusvahelisel lehel - ka kliendile paremini hallatav 
+- **POOD!** - Loomulikult toodete lisamine, Tootel on: pea pilt+galerii, toodete kirjeldused, toitumisalane teave, kuidas kasutada, video, transpordi info, püreekuubikute suurused ja tagasiside. Tagasisidede haldamine ja nendele vastamine. Tagasiside kinnitamine või spamiks panemine, kui ta pole õige. Tagasiside ilma kinnituseta lehele ei ilmu. 
+- Tellimused: nende haldamine ja statistika kodulehel. Kinnitus kirjad kliendile, kui ta on tellimuse teinud, kui on saadetud pakkimisse ja kui on saadetud välja. LISAKS: follow up kirjad 16 ja 60 päeva peale tellimuse tegemist (esimese tellimuse tegemist, järgmistega ei arvestata.
+- Tasuta kingi funktsioon - teatud summas ostes e-poest saab klient tasuta toote kaasa. 
+-  check out vorm ja selle kohustuslikud lahtrid. 
+- PDF arve liigub kliendile esimese kinnitava e-kirjaga kaasa. See kiri liigub ka meie tellimus@babycool.ee postkasti. 
+- TOOTED ja nende haldus, toodete kategoriseerimine, järjestus poes. 
+- Smaily liidestus ja sellega seotud pop-upid ning liitumisvormid uudiskirjaga
+- Maksete lahendus on Montoniolt
+- Kupongid ja nende loomine ning haldamine. 
+- Facebooki productseti ühendus'
+- Side cart 
+- SEO 
+- Kaks keelsuse haldamine 
+- 
