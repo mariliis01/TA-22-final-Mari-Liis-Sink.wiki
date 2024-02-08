@@ -1,19 +1,22 @@
+### Üldised
 * miski mis asendab Elementori funktsionaalsust
 * mingi kontakti vorm
 * CookieYes \| GDPR Cookie Consent
-* Custom Product Tabs for WooCommerce - või lahendame KKK? 
 * IP2Location Country Blocker - vb on vajalik turvalisusele ei oska öelda
-* Mingi translate 
+* Mingi translate (Loco / WPML)
 * Mingi plugin 24 / 7 backupiks - ManageWP - Worker või UpdraftPlus - Backup/Restor - Wordfence Security
-* Meta pixel for WordPress
-* PDF Invoices & Packing Slips for WooCommerce
-* Smaily for WP
-* Top Bar - ilmselt saab ka teisiti lahendada
+* Top Bar - ilmselt saab ka teisiti lahendada - Transpordi-> Altes inignist summast muudab trasnpordi hindu...
 * WP Store Locator
+
+### Marketing
 * Yoast SEO
+* Meta pixel for WordPress
+* Smaily for WP
 
 
 ### Woocommerce
+* Custom Product Tabs for WooCommerce - või lahendame KKK? 
+
 * Checkout Field Editor for WooCommerce
 * Conversios.io - All-in-one Google Analytics, Pixels and Product Feed Manager for WooCommerce
 * Free Gifts for WooCommerce / et saaks tasuta toote teatud summast kaasa määrata ostukorvi
@@ -21,7 +24,7 @@
 * Follow-Up Emails
 * Flexible Shipping - kuna on erisusi kuhu saadame ja kuhu mitte + 3 astmeline transporditasu süsteem 
 * Rearrange Woocommerce Products
-
+* PDF Invoices & Packing Slips for WooCommerce
 * WooCommerce Cart Abandonment Recovery
 * WooCommerce Email Customizer with Drag and Drop Email Builde
 * WooCommerce Gift Cards
