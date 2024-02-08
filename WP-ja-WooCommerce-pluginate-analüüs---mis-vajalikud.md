@@ -5,7 +5,7 @@
 * IP2Location Country Blocker - vb on vajalik turvalisusele ei oska öelda
 * Mingi translate (Loco / WPML)
 * Mingi plugin 24 / 7 backupiks - ManageWP - Worker või UpdraftPlus - Backup/Restor - Wordfence Security
-* Top Bar - ilmselt saab ka teisiti lahendada - Transpordi-> Alates minignist summast muudab trasnpordi hindu...
+* Top Bar - ilmselt saab ka teisiti lahendada - Transpordi-> Alates minignist summast muudab trasnpordi hindu...-> Main nav in babycool.ee that displays transport -> Could easily replace with custiom field
 * WP Store Locator
 
 ### Marketing
