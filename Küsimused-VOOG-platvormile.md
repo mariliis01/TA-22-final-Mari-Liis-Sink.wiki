@@ -12,3 +12,6 @@ Hetkel on saadetud VOOGile küsimused ja ootan neile vastuseid:
 •	SEO lahendus nägin on teil olemas süsteemis, ilmselt töötab hästi? Kuidas on klientide tagasiside?
 •	Kasutaksime seda Premium paketti, kas siis nn testversiooni luues saab sealseid kõiki funktsioone kasutada? 
 •	Kaks keelsus, lugesin et tervete artiklite ja lehtede puhul annab ta selle võimaluse luua uus inglis keelne leht, kuidas toimib see toodete puhul e-poes? 
+
+
+Küsimustele sai vastused. Kuid analüüsi käigus siiski asi liikus WP ja WooCommerce peale. 
