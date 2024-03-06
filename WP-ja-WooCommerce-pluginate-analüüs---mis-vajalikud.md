@@ -1,19 +1,16 @@
 ### Üldised
 * miski mis asendab Elementori funktsionaalsust
 * mingi kontakti vorm
-_* CookieYes \| GDPR Cookie Consent_
+**** CookieYes \| GDPR Cookie Consent_
 * Mingi translate (Loco / WPML)
 * Mingi plugin 24 / 7 backupiks - ManageWP - Worker või UpdraftPlus - Backup/Restor - Wordfence Security
-_* Top Bar - ilmselt saab ka teisiti lahendada - Transpordi-> Alates minignist summast muudab trasnpordi hindu...-> Main nav in babycool.ee that displays transport -> Could easily replace with custiom field_
+* Top Bar - ilmselt saab ka teisiti lahendada - Transpordi-> Alates minignist summast muudab trasnpordi hindu...-> Main nav in babycool.ee that displays transport -> Could easily replace with custiom field_
 
-***
-* 
-***
-_WP Store Locator -> displays stores on google maps._
+****WP Store Locator -> displays stores on google maps._
 
 ### Marketing
-_* Yoast SEO_
-_* Meta pixel for WordPress_
+**** Yoast SEO_
+**** Meta pixel for WordPress_
 * Smaily for WP
 * Follow-Up Emails
 * Conversios.io - All-in-one Google Analytics, Pixels and Product Feed Manager for WooCommerce
