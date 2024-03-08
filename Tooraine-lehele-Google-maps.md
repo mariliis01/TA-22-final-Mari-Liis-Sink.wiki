@@ -1,0 +1,1 @@
+Tooraine lehele teha Google Maps ja sinna panna mahetalunike asukohad? 
