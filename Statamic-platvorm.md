@@ -3,5 +3,6 @@ Plussid:
 * kliendivaade lihtne ja loogiline hallata.
 * puuduvad üleliigsed pluginad, mis saaksid halvata veebilehe ja poe töö, turvalisust ja privaatsust.
 *  Lehe funktsionaalsuse hoidmine kaasaegsena on lihtsam, kuna puuduvad pluginate vahelised seosed, mis võiksid lehe tööd ühe või teise uuendamisel häirida.
+
 Miinused: 
 * Puuduvad pluginad, peab muudatusteks kasutama arendajat, kes kirjutab koodi. 
