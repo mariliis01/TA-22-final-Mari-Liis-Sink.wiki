@@ -6,3 +6,6 @@ Plussid:
 
 Miinused: 
 * Puuduvad pluginad, peab muudatusteks kasutama arendajat, kes kirjutab koodi. 
+
+
+PS! Statamicu kasuks räägib veel see, et kliendi rahvusvaheline leht on loodud Statamicule ja antud platvormiga ollakse rahul.
